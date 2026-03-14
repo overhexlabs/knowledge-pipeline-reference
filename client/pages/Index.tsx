@@ -55,7 +55,7 @@ export default function Index() {
               <div className="flex flex-col sm:flex-row gap-3 pt-4">
                 <a
                   href="#quick-start"
-                  className="px-6 py-3 bg-accent text-black font-semibold rounded-full hover:bg-accent/90 transition-colors text-center"
+                  className="px-6 py-3 bg-accent text-white font-semibold rounded-full hover:bg-accent/90 transition-colors text-center"
                 >
                   Get Started
                 </a>
@@ -499,7 +499,7 @@ export default function Index() {
           <div className="text-center">
             <a
               href="mailto:support@paperflowing.com"
-              className="inline-block px-6 py-3 bg-accent text-black font-semibold rounded-full hover:bg-accent/90 transition-colors"
+              className="inline-block px-6 py-3 bg-accent text-white font-semibold rounded-full hover:bg-accent/90 transition-colors"
             >
               Contact us - support@paperflowing.com
             </a>
