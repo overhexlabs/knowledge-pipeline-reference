@@ -61,7 +61,7 @@ export default function Index() {
                 </a>
                 <a
                   href="https://github.com"
-                  className="px-6 py-3 border border-accent text-accent font-semibold rounded-full hover:bg-accent hover:text-black transition-colors text-center"
+                  className="px-6 py-3 border border-border text-foreground font-semibold rounded-full hover:bg-card transition-colors text-center"
                 >
                   GitHub
                 </a>
