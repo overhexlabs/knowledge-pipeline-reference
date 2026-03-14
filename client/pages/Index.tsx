@@ -445,7 +445,7 @@ export default function Index() {
                 className="border border-border rounded-lg p-6 bg-card backdrop-blur"
               >
                 <div className="mb-4">
-                  <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-accent text-black font-bold">
+                  <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-accent text-white font-bold">
                     {step.num}
                   </div>
                 </div>
