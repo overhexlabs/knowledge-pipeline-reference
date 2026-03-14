@@ -12,51 +12,51 @@
    * A different format will require also updating the theme in tailwind.config.ts.
   */
   :root {
-    --background: 0 0% 4%;
-    --foreground: 120 13% 94%;
+    --background: 0 0% 98%;
+    --foreground: 220 7% 20%;
 
-    --card: 150 8% 10%;
-    --card-foreground: 120 13% 94%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 7% 20%;
 
-    --popover: 150 8% 10%;
-    --popover-foreground: 120 13% 94%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 7% 20%;
 
     --primary: 210 8% 50%;
-    --primary-foreground: 120 13% 94%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 150 8% 15%;
-    --secondary-foreground: 120 13% 94%;
+    --secondary: 220 5% 90%;
+    --secondary-foreground: 220 7% 20%;
 
-    --muted: 150 5% 40%;
-    --muted-foreground: 120 7% 64%;
+    --muted: 220 5% 50%;
+    --muted-foreground: 220 5% 45%;
 
     --accent: 210 8% 50%;
-    --accent-foreground: 120 13% 94%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 120 13% 94%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 150 5% 22%;
-    --input: 150 8% 10%;
+    --border: 220 5% 85%;
+    --input: 220 5% 85%;
     --ring: 210 8% 50%;
 
     --radius: 22px;
 
-    --sidebar-background: 150 8% 10%;
+    --sidebar-background: 0 0% 100%;
 
-    --sidebar-foreground: 120 13% 94%;
+    --sidebar-foreground: 220 7% 20%;
 
-    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary: 210 8% 50%;
 
-    --sidebar-primary-foreground: 120 13% 94%;
+    --sidebar-primary-foreground: 0 0% 100%;
 
-    --sidebar-accent: 160 84% 39%;
+    --sidebar-accent: 220 5% 90%;
 
-    --sidebar-accent-foreground: 120 13% 94%;
+    --sidebar-accent-foreground: 220 7% 20%;
 
-    --sidebar-border: 150 5% 22%;
+    --sidebar-border: 220 5% 85%;
 
-    --sidebar-ring: 160 84% 39%;
+    --sidebar-ring: 210 8% 50%;
   }
 
   .dark {
@@ -113,9 +113,12 @@
 
   body {
     @apply bg-background text-foreground;
+  }
+
+  .dark {
     background-image:
-      radial-gradient(circle at 20% 50%, rgba(16, 185, 129, 0.05) 0%, transparent 50%),
-      radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.03) 0%, transparent 50%);
+      radial-gradient(circle at 20% 50%, rgba(168, 85, 247, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.03) 0%, transparent 50%);
   }
 
   :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
