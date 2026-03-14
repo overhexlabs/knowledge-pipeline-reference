@@ -8,7 +8,7 @@ export default function Index() {
       {/* Navigation */}
       <nav className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-sm">
         <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-          <div className="text-xl font-bold text-accent">PaperFlow</div>
+          <div className="text-xl font-bold text-foreground">PaperFlow</div>
           <div className="hidden md:flex gap-8 items-center text-sm">
             <a href="#features" className="hover:text-accent transition-colors">
               Features
